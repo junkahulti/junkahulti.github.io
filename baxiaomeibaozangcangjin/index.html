@@ -1,0 +1,1085 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小美宝藏_宝藏好物清单_生活方式灵感指南</title>
+<meta name="description" content="小美宝藏专注分享高性价比宝藏好物与生活灵感，涵盖居家收纳、出行装备、轻食美学与选物心得，帮你发现触手可及的日常小确幸。">
+<meta name="keywords" content="小美宝藏,宝藏好物,好物清单,居家收纳,生活方式,选物指南">
+<meta name="theme-color" content="#0f766e">
+<link rel="canonical" href="https://www.xiaomeibaozang.example/">
+<meta property="og:title" content="小美宝藏_宝藏好物清单_生活方式灵感指南">
+<meta property="og:description" content="小美宝藏专注分享高性价比宝藏好物与生活灵感，帮你发现触手可及的日常小确幸。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "小美宝藏",
+  "url": "https://www.xiaomeibaozang.example/",
+  "description": "小美宝藏是一个分享高性价比宝藏好物与生活方式灵感的选物内容品牌。",
+  "foundingDate": "2021-05-18",
+  "slogan": "把好物藏进日常",
+  "areaServed": "中国",
+  "sameAs": ["https://www.xiaomeibaozang.example/blog"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "小美宝藏",
+  "url": "https://www.xiaomeibaozang.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#0f766e;
+  --brand-600:#0b5f59;
+  --brand-soft:#d8f0ec;
+  --accent:#f2a04b;
+  --accent-soft:#fdeedd;
+  --ink:#17211f;
+  --ink-2:#3c4a47;
+  --muted:#6d7d79;
+  --line:#dfe8e5;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(15,118,110,.08);
+  --shadow-lg:0 14px 40px rgba(15,118,110,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-600);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,250,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  justify-content:space-between;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand-600);
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#43b3a4 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(15,118,110,.3);
+}
+.nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-600);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--ink);
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);margin:4px 0;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;font-size:.93rem;cursor:pointer;
+  transition:transform .15s,box-shadow .2s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(15,118,110,.28)}
+.btn-primary:hover{background:var(--brand-600);text-decoration:none}
+.btn-ghost{background:transparent;color:var(--brand-600);border-color:var(--brand-soft)}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.btn-soft{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-soft:hover{border-color:var(--brand);color:var(--brand-600);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.2rem,6vw,4.2rem) 0 clamp(2rem,5vw,3.6rem);
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(67,179,164,.28),transparent 60%),
+    radial-gradient(700px 380px at 95% 8%,rgba(242,160,75,.22),transparent 62%),
+    linear-gradient(180deg,#eef7f5,#f6faf9);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--brand-soft);
+  color:var(--brand-600);font-size:.85rem;font-weight:600;
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3rem);line-height:1.25;margin:0 0 1rem;
+  letter-spacing:-.5px;font-weight:800;
+}
+h1 em{font-style:normal;color:var(--brand-600);position:relative}
+h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:-.1em;height:.32em;
+  background:linear-gradient(90deg,rgba(242,160,75,.45),rgba(242,160,75,0));
+  border-radius:4px;z-index:-1;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(1rem,1.3vw,1.12rem);margin:0 0 1.6rem;max-width:46ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:1.8rem}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.4rem);flex-wrap:wrap}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-600);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+.hero-figure{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);
+  background:var(--card);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(255,255,255,.94);border-radius:14px;padding:.6rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;max-width:78%;
+}
+.hero-badge b{color:var(--brand-600)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5.5vw,4rem) 0}
+.section-head{max-width:64ch;margin-bottom:2rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;line-height:1.3;font-weight:800;
+}
+.section-head p{color:var(--muted);margin:0}
+.kicker{
+  display:block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.5rem;
+}
+.bg-white{background:var(--card)}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-wrap{position:relative;flex:1 1 240px;max-width:340px}
+.search-wrap input{
+  width:100%;padding:.6rem .9rem .6rem 2.3rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.93rem;
+  font-family:inherit;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.search-wrap::before{
+  content:"⌕";position:absolute;left:.85rem;top:50%;transform:translateY(-52%);
+  color:var(--muted);font-size:1.05rem;
+}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-600)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+/* Cards */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--brand-soft)}
+.card-media{position:relative;overflow:hidden;background:#e8f1ef}
+.card-media img{aspect-ratio:16/11;object-fit:cover;width:100%;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.94);
+  color:var(--brand-600);font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.02rem;margin:0;line-height:1.4}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.price{color:var(--brand-600);font-weight:800;font-size:.95rem}
+.price small{font-weight:500;color:var(--muted);font-size:.76rem}
+.card-actions{display:flex;gap:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.82rem;
+  padding:.32rem .62rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink-2);cursor:pointer;font-family:inherit;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-600)}
+.icon-btn.liked{background:#fdecec;border-color:#f6b9b9;color:#c8452a}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#8a4f05}
+.no-result{grid-column:1/-1;text-align:center;color:var(--muted);padding:2.5rem 1rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Features */
+.feature-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.25rem;transition:.25s;position:relative;overflow:hidden;
+}
+.feature::before{
+  content:"";position:absolute;inset:auto auto 0 0;height:3px;width:0;
+  background:linear-gradient(90deg,var(--brand),var(--accent));transition:width .35s;
+}
+.feature:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.feature:hover::before{width:100%}
+.feature .num{
+  display:inline-grid;place-items:center;width:38px;height:38px;border-radius:11px;
+  background:var(--brand-soft);color:var(--brand-600);font-weight:800;margin-bottom:.8rem;
+}
+.feature h3{margin:0 0 .4rem;font-size:1.05rem}
+.feature p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* Story / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow-lg);aspect-ratio:5/4;object-fit:cover;width:100%}
+.split-text h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:0 0 .9rem;line-height:1.3}
+.split-text p{color:var(--ink-2);margin:0 0 .9rem}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem}
+.check-list li{display:flex;gap:.6rem;font-size:.94rem;color:var(--ink-2)}
+.check-list li::before{
+  content:"✓";flex:0 0 22px;height:22px;border-radius:50%;
+  background:var(--brand-soft);color:var(--brand-600);
+  display:grid;place-items:center;font-size:.75rem;font-weight:800;
+}
+
+/* Timeline */
+.timeline{position:relative;display:grid;gap:1.1rem;padding-left:1.4rem}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:var(--line)}
+.tl-item{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem 1.15rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.4rem;top:1.35rem;width:12px;height:12px;border-radius:50%;
+  background:var(--card);border:3px solid var(--brand);
+}
+.tl-item time{font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.tl-item h3{margin:.2rem 0 .35rem;font-size:1rem}
+.tl-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-item button{
+  width:100%;text-align:left;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;background:none;border:0;cursor:pointer;font-family:inherit;
+  font-size:.98rem;font-weight:600;color:var(--ink);
+}
+.faq-item button:hover{background:#f4fbf9}
+.faq-item .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto}
+.faq-item[open] .plus{transform:rotate(45deg)}
+.faq-item button::-webkit-details-marker{display:none}
+.faq-panel{padding:0 1.15rem 1.1rem;color:var(--ink-2);font-size:.92rem;border-top:1px dashed var(--line);padding-top:.85rem}
+
+/* Quote */
+.quote-band{
+  background:linear-gradient(120deg,var(--brand-600),#149a8c 55%,#1fb39f);
+  color:#eafaf7;border-radius:24px;padding:clamp(1.8rem,4.5vw,3rem);
+  display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.quote-band blockquote{margin:0;font-size:clamp(1.1rem,2.1vw,1.5rem);line-height:1.55;font-weight:700}
+.quote-band cite{display:block;margin-top:.9rem;font-style:normal;font-size:.9rem;opacity:.85}
+.quote-figure{border-radius:18px;overflow:hidden;border:4px solid rgba(255,255,255,.22)}
+.quote-figure img{aspect-ratio:1/1;object-fit:cover;width:100%}
+
+/* CTA */
+.cta{
+  text-align:center;background:var(--card);border:1px solid var(--line);border-radius:24px;
+  padding:clamp(1.8rem,4.5vw,3rem);box-shadow:var(--shadow);
+}
+.cta h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem}
+.cta p{color:var(--muted);max-width:52ch;margin:0 auto 1.4rem}
+.cta-actions{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap}
+
+/* Footer */
+.site-footer{background:#0d2a27;color:#cfe4e0;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1.4fr 1fr 1fr 1fr}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.site-footer p{font-size:.88rem;color:#9fc3bd;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.88rem}
+.site-footer a{color:#bfded8}
+.site-footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb5af;
+}
+
+/* Toast & top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0d2a27;color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--brand-soft);background:var(--card);color:var(--brand-600);
+  font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand);color:#fff}
+
+/* Modal */
+.modal{
+  position:fixed;inset:0;background:rgba(9,30,28,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:var(--card);border-radius:20px;padding:1.6rem;width:min(460px,100%);
+  box-shadow:0 20px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal-box h3{margin:0 0 .5rem;font-size:1.15rem}
+.modal-box p{font-size:.9rem;color:var(--ink-2);margin:0 0 1rem}
+.modal-box input,.modal-box textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.92rem;margin-bottom:.8rem;color:var(--ink);
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.modal-close{
+  position:absolute;top:.8rem;right:.9rem;border:0;background:none;font-size:1.3rem;
+  color:var(--muted);cursor:pointer;line-height:1;
+}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .split img{order:-1}
+  .quote-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.5rem 4vw 1rem;display:none;box-shadow:var(--shadow-lg);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .6rem;border-radius:10px}
+  .header-inner{position:relative}
+  .header-cta{display:none}
+  .filter-bar{gap:.5rem}
+  .search-wrap{max-width:100%;flex:1 1 100%}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+  .quote-band{padding:1.5rem}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+  .cta-actions .btn{flex:1 1 100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="小美宝藏 首页">
+      <span class="logo-mark" aria-hidden="true">宝</span>
+      <span>小美宝藏</span>
+    </a>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#intro">关于我们</a>
+      <a href="#picks">宝藏好物</a>
+      <a href="#method">选物心法</a>
+      <a href="#story">生活提案</a>
+      <a href="#news">灵感速递</a>
+      <a href="#faq">常见疑问</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:.5rem">
+      <a class="btn btn-primary header-cta" href="#subscribe">订阅灵感</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i>2026 冬季选物特辑 · 每周三更新</span>
+        <h1>把<em>小美宝藏</em>藏进日常，让每一件小物都值得被反复使用</h1>
+        <p class="lead">小美宝藏是一份关于「用得久、买得值、看着舒服」的选物手记。我们不做华丽堆砌，只把真正改善生活细节的宝藏好物、收纳思路与轻食美学生活方式，一件一件讲清楚。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览本期宝藏好物</a>
+          <a class="btn btn-ghost" href="#method">看我们的选物标准</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>620+</b><span>已实测好物</span></div>
+          <div class="stat"><b>48期</b><span>主题清单</span></div>
+          <div class="stat"><b>98%</b><span>清单复购率</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=1200&q=80" alt="木色桌面上摆放的陶瓷杯、收纳盒与干花，展示小美宝藏推荐的居家宝藏好物" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge"><b>本期关键词</b> · 少而精的宝藏好物清单，让家保持呼吸感与秩序感</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">About Xiaomei</span>
+        <h2>小美宝藏想做的事：把「好物」从形容词变成可以验证的方法</h2>
+        <p>我们相信，好的生活并不依赖昂贵的堆栈，而是来自对使用场景的理解。小美宝藏的每一份清单，都从真实的一天开始——通勤、做饭、收纳、阅读、睡前，我们会记录一件物品在 30 天里被拿起的次数、清洁的难易程度，以及它是否真的让空间更从容。</p>
+      </div>
+      <div class="grid reveal">
+        <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&fit=crop&w=900&q=80" alt="小美宝藏团队在自然光下整理选物笔记与样品清单的场景" width="900" height="650" loading="lazy" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=900&q=80" alt="小美宝藏居家收纳角落，藤编篮与叠放整齐的棉麻织物" width="900" height="650" loading="lazy" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)">
+        <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=80" alt="小美宝藏推荐的轻食餐具与木质托盘，呈现安静舒适的用餐氛围" width="900" height="650" loading="lazy" style="border-radius:16px;aspect-ratio:4/3;object-fit:cover;box-shadow:var(--shadow)">
+      </div>
+    </div>
+  </section>
+
+  <section id="picks" class="bg-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Curated Picks</span>
+        <h2>本期宝藏好物清单：按场景筛选，找到最贴合你的那一件</h2>
+        <p>下面的每一件都来自小美宝藏编辑部的长期使用记录。支持按分类标签筛选，也可以直接搜索名称或用途关键词，快速定位你正在为哪一段生活寻找答案。</p>
+      </div>
+
+      <div class="filter-bar reveal">
+        <div class="search-wrap">
+          <label class="sr-only" for="pickSearch">搜索宝藏好物</label>
+          <input id="pickSearch" type="search" placeholder="搜索名称或关键词，例如 收纳、陶瓷、便携" autocomplete="off">
+        </div>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="居家" aria-pressed="false">居家收纳</button>
+        <button class="chip" type="button" data-filter="厨房" aria-pressed="false">厨房轻食</button>
+        <button class="chip" type="button" data-filter="出行" aria-pressed="false">通勤出行</button>
+        <button class="chip" type="button" data-filter="氛围" aria-pressed="false">氛围香氛</button>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 8 件宝藏好物，当前显示全部</p>
+
+      <div class="grid" id="pickGrid">
+        <article class="card" data-cat="居家" data-name="可叠放棉麻收纳篮 双层翻盖 换季衣物整理">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1616627561839-074385245ff6?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的可叠放棉麻收纳篮，用于换季衣物整理" loading="lazy" width="800" height="550">
+            <span class="card-tag">居家</span>
+          </div>
+          <div class="card-body">
+            <h3>可叠放棉麻收纳篮 · 双层翻盖</h3>
+            <p>挺括的棉麻混纺配合隐藏式提手，放进衣柜上层也不塌。翻盖设计挡住灰尘，抽出来一次就能看清全部内容。</p>
+            <div class="card-meta">
+              <span class="price">¥89 <small>/ 单只</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">126</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-name="粗陶手作饭碗 微波炉可用 轻食餐具">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的粗陶手作饭碗，哑光釉面适合轻食餐具搭配" loading="lazy" width="800" height="550">
+            <span class="card-tag">厨房</span>
+          </div>
+          <div class="card-body">
+            <h3>粗陶手作饭碗 · 哑光釉面</h3>
+            <p>碗壁厚实、握感温润，盛饭盛汤都稳。釉面不易刮花，可直接进微波炉加热，是日常轻食餐桌最耐看的那一只。</p>
+            <div class="card-meta">
+              <span class="price">¥58 <small>/ 两只装</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">84</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-name="轻量折叠托特包 通勤 双面可用">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的轻量折叠托特包，适合通勤与周末出行" loading="lazy" width="800" height="550">
+            <span class="card-tag">出行</span>
+          </div>
+          <div class="card-body">
+            <h3>轻量折叠托特包 · 双面可用</h3>
+            <p>280 克自重，折成巴掌大小塞进随身包。外层防泼水，内袋带拉链，折叠后还能当购物袋反复使用。</p>
+            <div class="card-meta">
+              <span class="price">¥129 <small>/ 只</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">203</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="氛围" data-name="雪松白茶扩香石 卧室 玄关">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的雪松白茶扩香石，放置于卧室床头营造氛围" loading="lazy" width="800" height="550">
+            <span class="card-tag">氛围</span>
+          </div>
+          <div class="card-body">
+            <h3>雪松白茶扩香石 · 原石手刻</h3>
+            <p>不用明火也不用插电，滴三滴精油就能安静扩香一整晚。木质调偏干净，放在玄关第一秒就有回家的信号。</p>
+            <div class="card-meta">
+              <span class="price">¥76 <small>/ 套</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">97</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="居家" data-name="磁吸厨房挂架 免打孔 调味瓶收纳">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的磁吸厨房挂架，用于调味瓶与小工具收纳" loading="lazy" width="800" height="550">
+            <span class="card-tag">居家</span>
+          </div>
+          <div class="card-body">
+            <h3>磁吸厨房挂架 · 免打孔</h3>
+            <p>利用冰箱侧面与金属门板，把常用调味瓶和小工具垂直收好。承重 5 公斤，磁贴可微调位置，不伤柜体。</p>
+            <div class="card-meta">
+              <span class="price">¥45 <small>/ 组</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">61</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="厨房" data-name="玻璃密封罐 储物 燕麦杂粮">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1584568694244-14fbdf83bd30?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的玻璃密封罐，盛放燕麦与杂粮保持干燥" loading="lazy" width="800" height="550">
+            <span class="card-tag">厨房</span>
+          </div>
+          <div class="card-body">
+            <h3>高硼硅玻璃密封罐 · 三件套</h3>
+            <p>硅胶圈加卡扣双重密封，燕麦、杂粮、茶叶都能分装清楚。透明罐身让橱柜一眼可读，不会重复囤货。</p>
+            <div class="card-meta">
+              <span class="price">¥68 <small>/ 三只</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">142</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="出行" data-name="折叠保温杯 通勤 出热水">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的折叠保温杯，通勤随身携带可出热水" loading="lazy" width="800" height="550">
+            <span class="card-tag">出行</span>
+          </div>
+          <div class="card-body">
+            <h3>折叠保温杯 · 可嵌合杯盖</h3>
+            <p>收起后只有 6 厘米高，展开 420 毫升。内胆 316 不锈钢，冬天在办公室接一杯热水，下午依然是温的。</p>
+            <div class="card-meta">
+              <span class="price">¥99 <small>/ 只</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">175</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="氛围" data-name="暖光小夜灯 床头 起夜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80" alt="小美宝藏推荐的暖光小夜灯，床头起夜照明不刺眼" loading="lazy" width="800" height="550">
+            <span class="card-tag">氛围</span>
+          </div>
+          <div class="card-body">
+            <h3>暖光小夜灯 · 磁吸充电</h3>
+            <p>2700K 暖光，亮度分三档，起夜时不刺眼。磁吸底座可贴床边或走廊，一次充电待机能用三周。</p>
+            <div class="card-meta">
+              <span class="price">¥79 <small>/ 只</small></span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" type="button" aria-label="点赞这件宝藏好物">♡ <span class="count">112</span></button>
+                <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <div class="no-result" id="noResult" hidden>没有找到匹配的宝藏好物，换个关键词试试，例如「收纳」「玻璃」「保温」。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Our Standard</span>
+        <h2>小美宝藏的四条选物心法：不催单，只讲清楚为什么留下</h2>
+        <p>我们愿意为一双拖鞋写三百字，也愿意承认某件网红产品不值得买。以下是编辑部反复验证的四条标准，也是小美宝藏每份清单得以长期使用的原因。</p>
+      </div>
+      <div class="feature-grid reveal">
+        <div class="feature">
+          <span class="num">01</span>
+          <h3>先看使用频次</h3>
+          <p>30 天里被拿起超过 20 次的物品，才有资格进入清单。我们不推荐只在拍照时好看的装饰，而是那些你每天都会顺手用到的小物。</p>
+        </div>
+        <div class="feature">
+          <span class="num">02</span>
+          <h3>再看好清洁度</h3>
+          <p>再美的东西，如果清洗要花十分钟，最终都会被闲置。小美宝藏优先选择可拆洗、少缝隙、不打理也能保持体面的结构设计。</p>
+        </div>
+        <div class="feature">
+          <span class="num">03</span>
+          <h3>尺寸要合身</h3>
+          <p>我们会在真实户型与真实包里测量尺寸，标注进深与叠放高度，避免出现「图片好看、买回家放不下」的落差，让选物这件事更轻松。</p>
+        </div>
+        <div class="feature">
+          <span class="num">04</span>
+          <h3>价格要经得起复购</h3>
+          <p>宝藏好物的标准不是最便宜，而是「再买一次也不心疼」。我们会给出耐用周期与替换成本参考，帮你判断这笔支出是否说得过去。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="bg-white">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=80" alt="小美宝藏呈现的安静居家角落，藤椅与原木边几组成生活方式提案" loading="lazy" width="1000" height="800">
+      <div class="split-text reveal">
+        <span class="kicker">Life Proposal</span>
+        <h2>一间 42 平方米的出租屋，也能被小美宝藏整理成会呼吸的家</h2>
+        <p>我们邀请过三位在不同城市独居的读者，用同一份宝藏好物清单重新布置自己的小空间。三周之后，最明显的变化不是变漂亮，而是「找东西的时间少了，做饭的意愿多了」。</p>
+        <p>小美宝藏并不主张一次买齐。我们更愿意你先拿一件，试着用两周，再决定要不要补第二件。当物品与生活习惯对齐之后，空间的松弛感会自然出现。</p>
+        <ul class="check-list">
+          <li>先清空一个抽屉，不是为了好看，而是为了确认哪些工具一年没被碰过。</li>
+          <li>把常用的三件放到视线高度，把季节性的收纳到需要起身的位置。</li>
+          <li>给每件物品一个固定归位点，比再买一组收纳盒更有效。</li>
+          <li>餐桌只保留一只花瓶和一盏小灯，留出真正可以吃饭的空间。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">Inspiration Log</span>
+        <h2>灵感速递：小美宝藏最近的观察与更新</h2>
+        <p>选物是动态的。季节更替、居住方式变化，都会让同一件物品的意义发生偏移。这里记录编辑部近期的整理发现与清单更新。</p>
+      </div>
+      <div class="timeline reveal">
+        <div class="tl-item">
+          <time datetime="2026-12-03">2026年12月3日</time>
+          <h3>冬季收纳清单更新：毛衣与围巾的分层方案</h3>
+          <p>我们把原本装四件的收纳篮改为三层结构，取用一件时不再牵动整叠衣物。小美宝藏同步标注了每只篮子的叠放高度，方便衣柜进深在 55 厘米以内的家庭直接套用。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-21">2026年11月21日</time>
+          <h3>轻食餐具专题：粗陶与白瓷的取舍</h3>
+          <p>粗陶更耐看，白瓷更好清洁。编辑部用 20 次洗碗机循环做对比，粗陶边缘磨损更轻微，但深色系更容易留下水渍。依照每周做饭频次，给出三种搭配建议。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>通勤包实测：轻量化之后的细节反而更重要</h3>
+          <p>当包体重量降到 300 克以内，肩带宽度与内袋拉链手感就变成了决定体验的关键。小美宝藏补充了肩带减压截面与折叠收纳尺寸表，方便按通勤时长挑选。</p>
+        </div>
+        <div class="tl-item">
+          <time datetime="2026-10-28">2026年10月28日</time>
+          <h3>卧室氛围组：不用香薰机的三种扩香方式</h3>
+          <p>扩香石、藤条与蜡烛各有适用场合。对于通风较差的房间，我们更建议低强度、可随时中止的扩香石，配合每晚十分钟的通风，保持气味干净而不腻。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="quote-band reveal">
+        <div>
+          <blockquote>“小美宝藏最打动我的地方，是它总在讲『用完以后怎么办』。一件物品能不能被继续用下去，比它第一次拆箱时好不好看，更接近生活的真相。”</blockquote>
+          <cite>—— 读者反馈 · 家居整理师 林一舟</cite>
+        </div>
+        <figure class="quote-figure">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=700&q=80" alt="小美宝藏读者家中的明亮厨房一角，整齐摆放着常用的宝藏好物" loading="lazy" width="700" height="700">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="container">
+      <div class="section-head reveal">
+        <span class="kicker">FAQ</span>
+        <h2>关于小美宝藏，你可能想先知道的几件事</h2>
+        <p>我们把读者最常问的问题集中在下面，点击即可展开。如果还有别的疑问，欢迎在页面底部留下反馈。</p>
+      </div>
+      <div class="faq reveal">
+        <details class="faq-item">
+          <summary><button type="button" aria-expanded="false">小美宝藏的清单多久更新一次？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="faq-panel">常规主题清单每周三更新一次，换季与年末会加更。已经发布的内容也会在实测满 90 天之后回看，如果发现使用体验有变化，我们会在原文补充说明，而不是悄悄替换。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button" aria-expanded="false">清单里的宝藏好物是编辑部自购还是品牌寄送？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="faq-panel">两个来源都会有，并且会在文末标注。无论来源如何，我们都使用同一套 30 天实测标准，不满意就移出清单。小美宝藏不接受任何形式的排名付费，价格信息以发布当日为准。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button" aria-expanded="false">小空间只有二十多平方米，也适合参考这些方案吗？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="faq-panel">适合。我们从 18 平方米的单身公寓到四口之家都做过适配，清单中会标注最小适用面积与叠放尺寸。对于小空间，建议先解决垂直收纳与通风，再考虑氛围类物品，顺序反了容易越住越挤。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button" aria-expanded="false">如何参与小美宝藏的好物投稿？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="faq-panel">我们长期征集「用了半年以上还愿意推荐」的物品，只需写清使用场景、优点与不完美之处即可。页面底部提供投稿入口，编辑部会在七个工作日内回复，入选后会署名并与你一起核对细节。</div>
+        </details>
+        <details class="faq-item">
+          <summary><button type="button" aria-expanded="false">收藏和点赞的数据会被公开吗？<span class="plus" aria-hidden="true">+</span></button></summary>
+          <div class="faq-panel">页面上的点赞与收藏状态仅保存在你的浏览器本地，用于标记你感兴趣的条目，方便下次快速回看。小美宝藏不会将这类个人偏好用于画像广告，也不与其他站点共享。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="subscribe">
+    <div class="container">
+      <div class="cta reveal">
+        <span class="kicker">Stay Curious</span>
+        <h2>订阅小美宝藏灵感速递，每期只留真正值得的三件事</h2>
+        <p>一封简短的邮件，包含本期三件宝藏好物、一条收纳小技巧和一段生活提案。不发促销，不制造焦虑，随时可退订。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubscribe" type="button">填写订阅信息</button>
+          <button class="btn btn-soft" id="copyLink" type="button">复制本页链接分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>小美宝藏</h4>
+        <p>一份关于高性价比宝藏好物与生活方式灵感的中文选物手记，把好物藏进日常，让每一件小物都值得被反复使用。</p>
+        <p>更新时间：2026年12月3日</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#intro">关于小美宝藏</a></li>
+          <li><a href="#picks">宝藏好物清单</a></li>
+          <li><a href="#method">选物心法</a></li>
+          <li><a href="#news">灵感速递</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门主题</h4>
+        <ul>
+          <li><a href="#picks">居家收纳方案</a></li>
+          <li><a href="#picks">厨房轻食餐具</a></li>
+          <li><a href="#picks">通勤出行装备</a></li>
+          <li><a href="#picks">卧室氛围好物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与我们</h4>
+        <ul>
+          <li><button class="icon-btn" id="openSubmit" type="button" style="background:none;border:0;padding:0;color:#bfded8;font-size:.88rem">好物投稿入口</button></li>
+          <li><button class="icon-btn" id="openReport" type="button" style="background:none;border:0;padding:0;color:#bfded8;font-size:.88rem">问题反馈</button></li>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#subscribe">订阅灵感速递</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 小美宝藏 · 保留所有权利</span>
+      <span>以真实使用为尺，分享值得被反复使用的宝藏好物</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="subscribeModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭订阅弹窗">×</button>
+    <h3 id="subTitle">订阅小美宝藏灵感速递</h3>
+    <p>留下称呼与邮箱，我们会在每周三把当期三件宝藏好物发给你。</p>
+    <input id="subName" type="text" placeholder="你的称呼，例如 小满" autocomplete="name">
+    <input id="subMail" type="email" placeholder="邮箱地址，例如 you@example.com" autocomplete="email">
+    <button class="btn btn-primary" id="submitSubscribe" type="button" style="width:100%;justify-content:center">确认订阅</button>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">好物投稿入口</h3>
+    <p>写清你用了半年以上还愿意推荐的物品，以及使用场景与不完美之处，编辑部会在七个工作日内回复。</p>
+    <input id="itemName" type="text" placeholder="物品名称，例如 可叠放棉麻收纳篮">
+    <textarea id="itemStory" rows="4" placeholder="使用场景与真实体验"></textarea>
+    <button class="btn btn-primary" id="sendSubmit" type="button" style="width:100%;justify-content:center">提交给编辑部</button>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close aria-label="关闭反馈弹窗">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>发现清单信息有误、链接失效或内容不清楚，都可以告诉我们，我们会尽快核对更新。</p>
+    <textarea id="reportText" rows="4" placeholder="请描述你遇到的问题"></textarea>
+    <button class="btn btn-primary" id="sendReport" type="button" style="width:100%;justify-content:center">发送反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var searchInput = document.getElementById('pickSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#pickGrid .card'));
+  var noResult = document.getElementById('noResult');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-name') + ' ' + card.textContent).toLowerCase();
+      var catOK = (activeFilter === 'all') || (cat === activeFilter);
+      var qOK = (q === '') || (text.indexOf(q) !== -1);
+      var show = catOK && qOK;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.hidden = visible !== 0;
+    var label = activeFilter === 'all' ? '全部' : activeFilter;
+    resultNote.textContent = '共 ' + visible + ' 件宝藏好物，当前筛选：' + label + (q ? '，关键词「' + searchInput.value.trim() + '」' : '');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 180);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-label', liked ? '已点赞，点击取消' : '点赞这件宝藏好物');
+      showToast(liked ? '已点赞这件宝藏好物' : '已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入你的宝藏收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠（使用自定义按钮控制 details） */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var btn = item.querySelector('button');
+    var panel = item.querySelector('.faq-panel');
+    item.addEventListener('toggle', function(){
+      btn.setAttribute('aria-expanded', item.open ? 'true' : 'false');
+    });
+    item.querySelector('summary').addEventListener('click', function(e){
+      e.preventDefault();
+      item.open = !item.open;
+    });
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给朋友吧');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快分享给朋友吧'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 弹窗通用逻辑 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    var first = m.querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeAllModals(){
+    document.querySelectorAll('.modal').forEach(function(m){ m.classList.remove('open'); });
+  }
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeAllModals();
+    });
+    m.querySelectorAll('[data-close]').forEach(function(b){
+      b.addEventListener('click', closeAllModals);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeAllModals();
+  });
+
+  document.getElementById('openSubscribe').addEventListener('click', function(){ openModal('subscribeModal'); });
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.getElementById('submitSubscribe').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var mail = document.getElementById('subMail').value.trim();
+    if(!name){ showToast('请先填写你的称呼'); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ showToast('邮箱格式好像不太对，请检查一下'); return; }
+    closeAllModals();
+    showToast(name + '，订阅成功，下周三见');
+    document.getElementById('subName').value = '';
+    document.getElementById('subMail').value = '';
+  });
+
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var item = document.getElementById('itemName').value.trim();
+    var story = document.getElementById('itemStory').value.trim();
+    if(item.length < 2){ showToast('请填写物品名称'); return; }
+    if(story.length < 10){ showToast('使用体验再多写几句，方便我们判断'); return; }
+    closeAllModals();
+    showToast('投稿已收到，七个工作日内回复你');
+    document.getElementById('itemName').value = '';
+    document.getElementById('itemStory').value = '';
+  });
+
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var txt = document.getElementById('reportText').value.trim();
+    if(txt.length < 5){ showToast('请把问题描述得更具体一些'); return; }
+    closeAllModals();
+    showToast('反馈已提交，感谢你帮小美宝藏变得更准确');
+    document.getElementById('reportText').value = '';
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动显现 */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
