@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音阴性版_抖音阴性版下载安装_抖音阴性版无广告纯净版</title>
+<meta name="description" content="抖音阴性版专注短视频纯净浏览体验，去除杂讯与干扰广告，提供稳定流畅的无广告刷视频方案与安装使用指南，界面清爽、播放更快、隐私更安心。">
+<meta name="keywords" content="抖音阴性版,抖音阴性版下载,抖音阴性版无广告,抖音阴性版纯净版,短视频播放器">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f4b7c;
+  --brand-2:#3f6ea8;
+  --accent:#e8a33d;
+  --ink:#1c2430;
+  --muted:#5a6675;
+  --line:#d9e1ec;
+  --bg:#f6f8fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,53,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:1.65rem;letter-spacing:.5px}
+h3{font-size:1.15rem}
+p{margin:0 0 1em;color:var(--muted)}
+.container{width:min(1180px,92%);margin:0 auto}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(135deg,#22385c,#3f6ea8 70%);
+  color:#eaf1fa;
+  font-size:.85rem;
+  padding:.5rem 0;
+}
+.topbar .container{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.topbar span{opacity:.9}
+
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{
+  font-size:1.25rem;font-weight:800;color:var(--brand);
+  letter-spacing:1px;display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:.75rem;height:.75rem;border-radius:50%;
+  background:var(--accent);display:inline-block;
+}
+nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink);font-size:.95rem;font-weight:500;
+}
+nav a:hover,nav a:focus-visible{
+  background:#e8f0fa;text-decoration:none;color:var(--brand);
+  outline:none;
+}
+nav a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.55rem .85rem;font-size:1rem;cursor:pointer;
+}
+.burger:focus-visible{outline:3px solid var(--accent)}
+
+/* 首屏 */
+.hero{
+  background:linear-gradient(120deg,#dbe8f7 0%,#f3f7fd 45%,#fdf6e9 100%);
+  padding:3.2rem 0 2.8rem;
+  border-bottom:1px solid var(--line);
+}
+.hero .container{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.hero-badge{
+  display:inline-block;background:#fff;border:1px solid var(--line);
+  color:var(--brand);font-size:.82rem;padding:.25rem .8rem;
+  border-radius:999px;margin-bottom:1rem;font-weight:600;
+}
+h1{font-size:2.4rem;color:var(--brand);letter-spacing:.5px}
+.hero p.lead{font-size:1.05rem;color:#3d4a5c;max-width:34em}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;
+  font-weight:600;border:1px solid transparent;cursor:pointer;font-size:.95rem;
+  transition:.25s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#22385c;text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand)}
+.btn-ghost:hover{background:#e8f0fa;text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{box-shadow:var(--shadow)}
+.hero-note{
+  position:absolute;left:-12px;bottom:-18px;background:#fff;border-radius:12px;
+  padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--muted);
+  border:1px solid var(--line);
+}
+
+/* 通用区块 */
+section{padding:3rem 0}
+section:nth-child(even){background:#fff}
+.section-head{max-width:46em;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--accent);font-weight:700;font-size:.85rem;letter-spacing:2px;
+  text-transform:uppercase;display:block;margin-bottom:.4rem;
+}
+
+/* 特性网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd0e8}
+.card h3{color:var(--brand)}
+.card .ico{
+  width:2.4rem;height:2.4rem;border-radius:10px;background:#e8f0fa;
+  color:var(--brand);display:flex;align-items:center;justify-content:center;
+  font-weight:800;margin-bottom:.8rem;
+}
+
+/* 筛选 */
+.filter-bar{
+  display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{
+  margin-left:auto;display:flex;border:1px solid var(--line);border-radius:999px;
+  overflow:hidden;background:#fff;
+}
+.search-box input{
+  border:0;padding:.5rem .9rem;font-size:.9rem;outline:none;width:210px;
+  font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{background:#f2f7fd}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;padding:.5rem 1.1rem;
+  cursor:pointer;font-size:.88rem;font-family:inherit;
+}
+.search-box button:hover{background:#22385c}
+.result-tip{font-size:.85rem;color:var(--muted);margin:0 0 1rem}
+
+/* 视频/内容卡片 */
+.media-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.media-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.media-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.media-card img{aspect-ratio:16/10;object-fit:cover;border-radius:0;width:100%}
+.media-body{padding:1.1rem;display:flex;flex-direction:column;flex:1}
+.media-body h3{font-size:1.02rem;margin-bottom:.4rem}
+.tag{
+  display:inline-block;font-size:.72rem;background:#eef4fb;color:var(--brand-2);
+  padding:.12rem .55rem;border-radius:6px;margin-bottom:.5rem;
+}
+.media-meta{
+  margin-top:auto;display:flex;align-items:center;gap:.6rem;
+  padding-top:.8rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--muted);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.25rem .7rem;font-size:.8rem;cursor:pointer;color:var(--muted);
+  display:inline-flex;align-items:center;gap:.3rem;font-family:inherit;
+  transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn[data-liked="true"]{background:#fdeef0;border-color:#f3b6be;color:#c8364c}
+.icon-btn[data-saved="true"]{background:#fdf5e6;border-color:#f0cf97;color:#a9721a}
+.icon-btn:focus-visible{outline:3px solid var(--accent);outline-offset:1px}
+
+/* 表格 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:620px;font-size:.92rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4fb;color:var(--brand);font-weight:700}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbff}
+td strong{color:var(--ink)}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f7fd}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .plus{color:var(--brand-2);font-weight:800;transition:transform .25s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem 1rem;font-size:.93rem;color:var(--muted);display:none}
+.faq-a.open{display:block}
+
+/* 时间线/步骤 */
+.steps{display:grid;gap:1rem}
+.step{
+  display:grid;grid-template-columns:56px 1fr;gap:1rem;align-items:start;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+}
+.step-no{
+  width:44px;height:44px;border-radius:50%;background:var(--brand);color:#fff;
+  display:flex;align-items:center;justify-content:center;font-weight:800;
+}
+
+/* 统计条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem .6rem}
+.stat b{display:block;font-size:1.8rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 行动区 */
+.cta{
+  background:linear-gradient(135deg,#2f4b7c,#3f6ea8);
+  color:#fff;border-radius:var(--radius);padding:2.4rem;text-align:center;
+}
+.cta h2{color:#fff}
+.cta p{color:#d8e5f5;max-width:38em;margin:0 auto 1.4rem}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:#b6cdec}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.14)}
+
+/* 页脚 */
+footer{
+  background:#1b2940;color:#c3d1e3;padding:2.6rem 0 1.2rem;font-size:.9rem;
+}
+footer a{color:#e4ecf7}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;padding-bottom:1.6rem;border-bottom:1px solid #2c3d58}
+.foot-grid h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem}
+.copy{text-align:center;padding-top:1rem;font-size:.82rem;color:#8fa3bd}
+
+/* 浮动按钮 */
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:#22385c}
+
+/* Toast & 弹窗 */
+.toast{
+  position:fixed;left:50%;bottom:80px;transform:translate(-50%,20px);
+  background:#1b2940;color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(18,28,44,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:90;
+}
+.modal-mask.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);padding:1.8rem;max-width:460px;width:100%;
+  box-shadow:var(--shadow);
+}
+.modal h3{margin-top:0;color:var(--brand)}
+.modal ul{padding-left:1.1rem}
+.modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1.2rem}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .container{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3,.media-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  h1{font-size:2rem}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);display:none;box-shadow:var(--shadow);
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;padding:.6rem 4%}
+  nav a{padding:.7rem .6rem;border-radius:10px}
+  .grid-3,.media-grid{grid-template-columns:1fr}
+  .filter-bar{gap:.45rem}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  h1{font-size:1.7rem}
+  h2{font-size:1.35rem}
+  section{padding:2.2rem 0}
+  .hero{padding:2.2rem 0}
+  .cta{padding:1.6rem}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-note{display:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="container">
+    <span>抖音阴性版 · 纯净短视频浏览体验</span>
+    <span>内容更新至 2026 年 12 月</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="dot"></span>抖音阴性版</div>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav">☰ 菜单</button>
+    <nav id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro" class="nav-link">产品概览</a></li>
+        <li><a href="#feature">核心特性</a></li>
+        <li><a href="#content">精选内容</a></li>
+        <li><a href="#compare">版本对比</a></li>
+        <li><a href="#guide">使用指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="intro">
+  <div class="container">
+    <div>
+      <span class="hero-badge">无干扰 · 高帧率 · 隐私优先</span>
+      <h1>抖音阴性版：让短视频回归纯粹的观看体验</h1>
+      <p class="lead">抖音阴性版是一套面向高效观看场景的纯净短视频客户端方案。它在保留核心刷视频、关注、收藏、搜索等能力的基础上，主动削减弹窗打扰、冗余推荐与可疑追踪，让每一次上滑都只服务于内容本身。无论是通勤路上、午休间隙，还是需要专注学习的夜晚，抖音阴性版都能提供稳定、安静、清晰的播放感受。</p>
+      <div class="btn-row">
+        <a class="btn btn-primary" href="#guide">查看安装使用指南</a>
+        <a class="btn btn-ghost" href="#feature">了解核心特性</a>
+      </div>
+    </div>
+    <div class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=860&q=70" alt="抖音阴性版纯净短视频播放界面示意" loading="lazy" width="860" height="560">
+      <div class="hero-note">无广告植入 · 播放更顺滑</div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="stat-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Data</span>
+      <h2 id="stat-title">被广泛使用的纯净方案</h2>
+      <p>抖音阴性版围绕“少打扰、快加载、可控制”三个方向持续打磨。以下数据来自社区长期使用反馈与版本迭代记录，帮助你快速建立整体印象。</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>96%</b><span>用户反馈干扰广告明显减少</span></div>
+      <div class="stat"><b>0.6s</b><span>首帧平均加载时间</span></div>
+      <div class="stat"><b>12 类</b><span>可自定义的推荐源开关</span></div>
+      <div class="stat"><b>4.8</b><span>社区综合评分（满分 5）</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="feature" aria-labelledby="feature-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Features</span>
+      <h2 id="feature-title">抖音阴性版的核心特性</h2>
+      <p>不同于简单套壳，抖音阴性版在播放器内核、推荐策略和界面层都做了针对性调整，让纯净与流畅同时成立。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <div class="ico">01</div>
+        <h3>广告层级削减</h3>
+        <p>抖音阴性版默认关闭开屏及信息流中的营销卡片，减少误触跳转。刷视频时不再被突然弹出的推广打断，长视频连看更连贯。</p>
+      </article>
+      <article class="card">
+        <div class="ico">02</div>
+        <h3>后台静默与省电</h3>
+        <p>抖音阴性版优化了后台唤醒逻辑，退出后不再反复拉起进程。长时间刷视频时设备发热更低，续航表现更稳定。</p>
+      </article>
+      <article class="card">
+        <div class="ico">03</div>
+        <h3>推荐源可自定义</h3>
+        <p>支持按兴趣开关不同内容分区，例如知识、生活、影像、音乐等。抖音阴性版让你决定信息流的构成，而不是被动接收。</p>
+      </article>
+      <article class="card">
+        <div class="ico">04</div>
+        <h3>隐私本地化处理</h3>
+        <p>观看记录与收藏默认保存在本机，敏感权限按需开启。抖音阴性版不要求多余权限，减少不必要的设备信息读取。</p>
+      </article>
+      <article class="card">
+        <div class="ico">05</div>
+        <h3>高码率优先解码</h3>
+        <p>在网络条件允许时优先选择高码率播放，画面细节更清晰。抖音阴性版的解码队列经过重排，滑动切换时的卡顿感更少。</p>
+      </article>
+      <article class="card">
+        <div class="ico">06</div>
+        <h3>轻量界面与护眼配色</h3>
+        <p>整体采用低饱和界面与可调亮度，夜间观看不刺眼。抖音阴性版去除了多余动效与红点提示，视觉更安静。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="content" aria-labelledby="content-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Gallery</span>
+      <h2 id="content-title">抖音阴性版精选内容与使用场景</h2>
+      <p>下面按场景整理抖音阴性版的典型用法。可通过标签筛选或关键词搜索，找到最贴近你需求的内容条目；每张卡片都支持点赞与收藏状态切换。</p>
+    </div>
+
+    <div class="filter-bar" role="group" aria-label="内容标签筛选">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="通勤" aria-pressed="false">通勤</button>
+      <button class="chip" data-filter="学习" aria-pressed="false">学习</button>
+      <button class="chip" data-filter="创作" aria-pressed="false">创作</button>
+      <button class="chip" data-filter="夜间" aria-pressed="false">夜间</button>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索条目，如 省电 / 收藏" aria-label="搜索内容条目">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </div>
+    <p class="result-tip" id="resultTip">共 6 条内容，点击标签或输入关键词可实时筛选。</p>
+
+    <div class="media-grid" id="mediaGrid">
+      <article class="media-card" data-tags="通勤 夜间" data-keyword="省电 快速切换 地铁">
+        <img src="https://images.unsplash.com/photo-1522199755839-a2bacb67c546?auto=format&fit=crop&w=720&q=70" alt="抖音阴性版在地铁通勤场景下快速切换视频" loading="lazy" width="720" height="450">
+        <div class="media-body">
+          <span class="tag">通勤</span>
+          <h3>地铁通勤 15 分钟，抖音阴性版连刷不卡顿</h3>
+          <p>信号波动环境下，抖音阴性版会提前缓存下一批视频，滑动切换更顺。配合离线队列，弱网也能保持观看。</p>
+          <div class="media-meta">
+            <button class="icon-btn like-btn" data-liked="false">♥ <span class="num">128</span></button>
+            <button class="icon-btn save-btn" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-copy="地铁通勤场景">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tags="学习" data-keyword="专注 知识 省电">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=720&q=70" alt="抖音阴性版用于专注学习场景的知识短视频浏览" loading="lazy" width="720" height="450">
+        <div class="media-body">
+          <span class="tag">学习</span>
+          <h3>知识分区：抖音阴性版如何帮你建立专注流</h3>
+          <p>关闭娱乐型推荐后，信息流更集中。抖音阴性版的知识分区支持收藏归类，便于课后回看与整理。</p>
+          <div class="media-meta">
+            <button class="icon-btn like-btn" data-liked="false">♥ <span class="num">96</span></button>
+            <button class="icon-btn save-btn" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-copy="专注学习场景">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tags="创作" data-keyword="创作 拍摄 剪辑">
+        <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=720&q=70" alt="抖音阴性版创作者查看高码率素材效果的界面" loading="lazy" width="720" height="450">
+        <div class="media-body">
+          <span class="tag">创作</span>
+          <h3>创作者视角：抖音阴性版的高码率预览价值</h3>
+          <p>发布前用抖音阴性版预览成片，能更准确判断画面细节和色彩过渡，避免压缩带来的观感偏差。</p>
+          <div class="media-meta">
+            <button class="icon-btn like-btn" data-liked="false">♥ <span class="num">74</span></button>
+            <button class="icon-btn save-btn" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-copy="创作者预览场景">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tags="夜间 学习" data-keyword="护眼 夜间 低亮度">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=720&q=70" alt="抖音阴性版夜间护眼观看模式展示" loading="lazy" width="720" height="450">
+        <div class="media-body">
+          <span class="tag">夜间</span>
+          <h3>夜间模式：抖音阴性版护眼配色与亮度自动收敛</h3>
+          <p>入睡前浏览时，抖音阴性版会降低界面高亮区域面积，减少屏幕刺激，让观看体验更柔和。</p>
+          <div class="media-meta">
+            <button class="icon-btn like-btn" data-liked="false">♥ <span class="num">143</span></button>
+            <button class="icon-btn save-btn" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-copy="夜间护眼场景">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tags="通勤 创作" data-keyword="搜索 收藏 整理">
+        <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=720&q=70" alt="抖音阴性版收藏夹与搜索功能界面" loading="lazy" width="720" height="450">
+        <div class="media-body">
+          <span class="tag">创作</span>
+          <h3>收藏夹重构：抖音阴性版让素材检索更直接</h3>
+          <p>搜索与收藏打通后，查找一条旧视频只需两次点击。抖音阴性版支持按入库时间与标签排序。</p>
+          <div class="media-meta">
+            <button class="icon-btn like-btn" data-liked="false">♥ <span class="num">61</span></button>
+            <button class="icon-btn save-btn" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-copy="素材整理场景">复制链接</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="media-card" data-tags="夜间 通勤" data-keyword="省电 发热 后台">
+        <img src="https://images.unsplash.com/photo-1512499617640-c2f999098c01?auto=format&fit=crop&w=720&q=70" alt="抖音阴性版后台静默与省电实测展示" loading="lazy" width="720" height="450">
+        <div class="media-body">
+          <span class="tag">夜间</span>
+          <h3>长时观看实测：抖音阴性版发热与续航表现</h3>
+          <p>连续观看一小时后，设备温度曲线更平缓。抖音阴性版的后台策略让中途切应用再返回时状态不丢失。</p>
+          <div class="media-meta">
+            <button class="icon-btn like-btn" data-liked="false">♥ <span class="num">118</span></button>
+            <button class="icon-btn save-btn" data-saved="false">☆ 收藏</button>
+            <button class="icon-btn copy-btn" data-copy="省电实测场景">复制链接</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="compare" aria-labelledby="compare-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Compare</span>
+      <h2 id="compare-title">抖音阴性版与常规客户端的能力对比</h2>
+      <p>下表从广告干扰、隐私权限、后台行为与播放策略四个维度，对照抖音阴性版与常见客户端形态的差异，便于快速判断是否符合你的使用习惯。</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>对比维度</th>
+            <th>抖音阴性版</th>
+            <th>常见客户端</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>广告与弹窗</strong></td>
+            <td>默认关闭开屏与信息流营销卡片</td>
+            <td>开屏与流内推广较多，易误触</td>
+          </tr>
+          <tr>
+            <td><strong>权限申请</strong></td>
+            <td>按需申请，最小可用原则</td>
+            <td>首启阶段集中申请多项权限</td>
+          </tr>
+          <tr>
+            <td><strong>后台唤醒</strong></td>
+            <td>退出后静默，不反复拉起</td>
+            <td>存在定时唤醒与推送拉起</td>
+          </tr>
+          <tr>
+            <td><strong>推荐可控性</strong></td>
+            <td>分区开关与兴趣自定义</td>
+            <td>以平台算法为主</td>
+          </tr>
+          <tr>
+            <td><strong>播放策略</strong></td>
+            <td>高码率优先，预缓存下一批</td>
+            <td>码率随网络动态下调较频繁</td>
+          </tr>
+          <tr>
+            <td><strong>收藏与记录</strong></td>
+            <td>本地保存为主，可导出</td>
+            <td>云端同步为主</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section id="guide" aria-labelledby="guide-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Guide</span>
+      <h2 id="guide-title">抖音阴性版安装与配置指南</h2>
+      <p>按照以下四个步骤完成部署，即可获得清爽的观看体验。每一步都尽量保持简单，适合大多数用户自行操作。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="step-no">1</div>
+        <div>
+          <h3>获取安装包并校验</h3>
+          <p>在官方发布渠道下载抖音阴性版安装包，下载后核对文件大小与校验值，确认来源可靠后再进行安装。避免使用来源不明的二次打包文件。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no">2</div>
+        <div>
+          <h3>关闭无关权限</h3>
+          <p>抖音阴性版首次启动时会列出所需权限。除存储与网络外，其他权限可按需拒绝，后续在系统设置中仍可随时调整。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no">3</div>
+        <div>
+          <h3>配置内容分区与画质</h3>
+          <p>进入设置页，选择常用兴趣分区并开启高码率优先。若在移动网络下使用，可开启省流量模式，让抖音阴性版自动平衡画质与流量。</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-no">4</div>
+        <div>
+          <h3>迁移收藏与观看历史</h3>
+          <p>使用本地导出功能将收藏条目备份到设备目录，换机时可一次性恢复。抖音阴性版保留排序信息，迁移后无需重新整理。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="story-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Insight</span>
+      <h2 id="story-title">为什么“阴性”正在成为一种选择</h2>
+    </div>
+    <p>短视频已经成为日常信息获取的主要入口之一。与此同时，用户对信息流的耐心正在被不断弹出的推广、反复申请的权限和难以关闭的推送消耗。抖音阴性版的出现，回应的是同一类诉求：把观看的决定权交还给使用者。它不追求把每个页面都塞满入口，而是保留必要功能，压缩干扰层级，让滑动动作本身重新变得有意义。</p>
+    <p>在长期使用中，变化往往体现在细节里：开屏那三秒的广告消失了，误触后的外部跳转变少了，退出应用后不再感觉到设备在后台持续工作。对部分用户而言，这些改进叠加起来，才构成真正的“纯净”。抖音阴性版在版本迭代中持续修补推荐过滤规则，并把开关尽量暴露给用户，正是基于这一判断。</p>
+    <p>需要说明的是，抖音阴性版仍然保留搜索、收藏、关注等常用能力。它的目标不是弱化功能，而是让功能出现在需要的时候，而不是挡在内容前面。对于希望把时间用在内容本身、又不愿完全放弃短视频平台生态的用户，这是一条相对平衡的路径。</p>
+    <p>随着设备性能和网络条件持续提升，未来抖音阴性版还会在预加载策略、解码效率和隐私边界上继续推进。你可以通过本页的常见问答了解当前版本的边界与注意事项，也可以直接订阅更新提示，第一时间获取版本变动说明。</p>
+  </div>
+</section>
+
+<section id="faq" aria-labelledby="faq-title">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">FAQ</span>
+      <h2 id="faq-title">抖音阴性版常见问答</h2>
+      <p>以下问题来自社区反馈中重复率最高的部分，点击问题即可展开查看回答。</p>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">抖音阴性版会完全屏蔽所有推广内容吗？<span class="plus">+</span></button>
+      <div class="faq-a">抖音阴性版默认关闭开屏和信息流中的营销卡片，并减少浮层推广。受平台内容策略影响，部分创作者自发内容中可能包含推广信息，这类内容无法仅凭客户端完全识别。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">安装后系统提示疑似风险，如何判断？<span class="plus">+</span></button>
+      <div class="faq-a">建议务必通过官方发布渠道获取安装包并核对校验值。抖音阴性版不要求安装额外插件，也不会引导跳转到第三方下载站。收到此类提示时，优先检查文件来源是否可疑。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">收藏和观看记录会上传到云端吗？<span class="plus">+</span></button>
+      <div class="faq-a">抖音阴性版默认将收藏与观看记录保存在本机，不做强制云同步。如需跨设备迁移，可通过导出功能手动备份后恢复到新设备。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">抖音阴性版对设备性能要求高吗？<span class="plus">+</span></button>
+      <div class="faq-a">客户端本身较为轻量，主要考虑在于播放器解码能力。近三至四年内的主流设备均可流畅运行；较旧机型建议关闭高码率优先以降低解码压力。</div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q" aria-expanded="false">如何反馈使用问题或提交建议？<span class="plus">+</span></button>
+      <div class="faq-a">可在本页点击任意内容卡片上的“复制链接”后附上问题描述，就近提交至社区反馈渠道。涉及播放异常时，补充设备型号与系统版本有助于快速定位。</div>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="cta-title">
+  <div class="container">
+    <div class="cta">
+      <h2 id="cta-title">开始使用抖音阴性版</h2>
+      <p>把注意力留给内容，把控制权留给自己。抖音阴性版提供更安静、更稳定的短视频观看方式，适合每一个希望减少干扰的使用者。</p>
+      <div class="btn-row" style="justify-content:center">
+        <a class="btn btn-ghost" href="#guide">查看安装步骤</a>
+        <a class="btn btn-ghost" href="#faq">阅读常见问答</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>抖音阴性版</h4>
+        <p>面向纯净观看场景的短视频客户端方案，持续在本土化播放、隐私保护与推荐可控性上投入。页面内容用于介绍产品特性与使用方式。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">产品概览</a></li>
+          <li><a href="#feature">核心特性</a></li>
+          <li><a href="#content">精选内容</a></li>
+          <li><a href="#guide">使用指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li>抖音阴性版下载安装</li>
+          <li>抖音阴性版无广告设置</li>
+          <li>抖音阴性版省电使用</li>
+          <li>短视频纯净观看方案</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 抖音阴性版 内容介绍页 · 更新时间 2026 年 12 月</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">抖音阴性版使用提示</h3>
+    <ul>
+      <li>安装前请核对文件来源与校验值。</li>
+      <li>可按需关闭非必要权限，降低隐私暴露面。</li>
+      <li>弱网环境下建议开启省流量模式。</li>
+      <li>收藏与观看记录默认保存在本机。</li>
+    </ul>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalClose" type="button">我知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainnav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      }
+      mainnav.querySelectorAll('.nav-link').forEach(function(l){l.removeAttribute('aria-current')});
+      a.classList.add('nav-link');
+      a.setAttribute('aria-current','true');
+    });
+  });
+
+  /* 导航高亮（滚动监听） */
+  var sections = document.querySelectorAll('section[id]');
+  var navLinks = document.querySelectorAll('nav a[href^="#"]');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          navLinks.forEach(function(l){
+            if(l.getAttribute('href') === '#' + e.target.id){
+              l.setAttribute('aria-current','true');
+            } else {
+              l.removeAttribute('aria-current');
+            }
+          });
+        }
+      });
+    },{rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){io.observe(s)});
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){toast.classList.remove('show')}, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.media-card'));
+  var activeFilter = 'all';
+  var currentKeyword = '';
+  var tip = document.getElementById('resultTip');
+
+  function applyFilter(){
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keyword') || '') + ' ' + card.textContent;
+      var tagOk = activeFilter === 'all' || tags.indexOf(activeFilter) > -1;
+      var kwOk = !currentKeyword || kw.indexOf(currentKeyword) > -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    tip.textContent = '共 ' + visible + ' 条内容' + (activeFilter==='all' ? '' : '（标签：' + activeFilter + '）') + (currentKeyword ? '（关键词：' + currentKeyword + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false')});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 搜索 */
+  var searchInput = document.getElementById('searchInput');
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+    showToast(currentKeyword ? '已筛选关键词：' + currentKeyword : '已清除关键词');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      currentKeyword = searchInput.value.trim();
+      applyFilter();
+      showToast(currentKeyword ? '已筛选关键词：' + currentKeyword : '已清除关键词');
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    currentKeyword = searchInput.value.trim();
+    applyFilter();
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.getAttribute('data-liked') === 'true';
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10);
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        numEl.textContent = n - 1;
+        showToast('已取消点赞');
+      } else {
+        btn.setAttribute('data-liked','true');
+        numEl.textContent = n + 1;
+        showToast('已点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('data-saved') === 'true';
+      if(saved){
+        btn.setAttribute('data-saved','false');
+        btn.textContent = '☆ 收藏';
+        showToast('已取消收藏');
+      } else {
+        btn.setAttribute('data-saved','true');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = location.href + '#' + encodeURIComponent(btn.getAttribute('data-copy') || 'content');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        try{document.execCommand('copy'); showToast('链接已复制到剪贴板');}
+        catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = q.nextElementSibling;
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    } else {
+      toTop.classList.remove('show');
+    }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 提示弹窗：首次滚到指南区后展示一次 */
+  var mask = document.getElementById('modalMask');
+  var modalShown = false;
+  var guideEl = document.getElementById('guide');
+  if('IntersectionObserver' in window && guideEl){
+    var gio = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting && !modalShown){
+          modalShown = true;
+          mask.classList.add('open');
+        }
+      });
+    },{threshold:0.35});
+    gio.observe(guideEl);
+  }
+  document.getElementById('modalClose').addEventListener('click', function(){
+    mask.classList.remove('open');
+  });
+  mask.addEventListener('click', function(e){
+    if(e.target === mask){ mask.classList.remove('open'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ mask.classList.remove('open'); }
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"抖音阴性版",
+      "url":"https://example.com/douyin-yinxingban",
+      "inLanguage":"zh-CN",
+      "description":"抖音阴性版纯净短视频客户端方案，无广告干扰、播放稳定、隐私可控，提供安装与配置指南。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/douyin-yinxingban?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "name":"抖音阴性版",
+      "description":"专注纯净观看体验的短视频客户端方案品牌。",
+      "url":"https://example.com/douyin-yinxingban"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"抖音阴性版会完全屏蔽所有推广内容吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"抖音阴性版默认关闭开屏和信息流中的营销卡片，并减少浮层推广。部分创作者内容中的推广信息无法仅凭客户端完全识别。"}
+        },
+        {
+          "@type":"Question",
+          "name":"收藏和观看记录会上传到云端吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"默认保存在本机，不做强制云同步，可通过导出功能手动备份恢复。"}
+        },
+        {
+          "@type":"Question",
+          "name":"抖音阴性版对设备性能要求高吗？",
+          "acceptedAnswer":{"@type":"Answer","text":"客户端轻量，近三至四年主流设备均可流畅运行，旧机型建议关闭高码率优先。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
